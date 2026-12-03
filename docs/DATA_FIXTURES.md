@@ -67,7 +67,7 @@ To wire Holder Wall to your own data source:
 
 1. Replace the contents of `src/data/holder-wall.fixture.json` with your data, matching the schema above.
 2. Ensure your data source is **read-only** — no write access, no private keys, no paid Dune execution in this repo.
-3. If connecting to Dune Analytics or a comparable provider, build a separate server-side proxy that holds credentials outside this repository. Never commit API keys here.
+3. If connecting to a live analytics provider, build a separate server-side proxy that holds credentials outside this repository. Never commit API keys here.
 4. Use clearly labeled demo addresses or sanitized public addresses only. Do not include real sensitive wallet labels or identity annotations.
 5. Update `_note` and `as_of` to reflect the source and freshness.
 
